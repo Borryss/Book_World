@@ -1,0 +1,31 @@
+{% extends "store/base.html" %}
+
+{% block title %}Books — Bookworld{% endblock %}
+
+{% block content %}
+  <h2 class="page-title">Books</h2>
+  {% if books %}
+    <ul class="book-list">
+      {% for book in books %}
+        <li>
+          {% if book.cover %}
+            <img
+              class="book-cover-thumb"
+              src="{{ book.cover.url }}"
+              alt="{{ book.title }} cover"
+            >
+          {% else %}
+            <span class="no-image">No image</span>
+          {% endif %}
+          <a href="{% url 'store:book_detail' book.pk %}">{{ book.title }}</a>
+          <div class="meta">
+            {{ book.author }} · {{ book.category.name }} ·
+            <span class="price">${{ book.price }}</span>
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p class="empty">No books yet. Add some in the admin.</p>
+  {% endif %}
+{% endblock %}

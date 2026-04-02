@@ -1,0 +1,157 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.55;
+  color: #1a1a1a;
+  background: #f6f4f0;
+}
+
+a {
+  color: #2c5282;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.site-header {
+  background: #2d3748;
+  color: #f7fafc;
+  padding: 1rem 1.5rem;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: normal;
+  letter-spacing: 0.02em;
+}
+
+.site-header a {
+  color: inherit;
+}
+
+.site-header a:hover {
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.header-nav a {
+  margin-left: 0.75rem;
+}
+
+.header-username {
+  margin-left: 0.75rem;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.page-title {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: normal;
+}
+
+.book-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.book-list li {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.book-list li:last-child {
+  border-bottom: none;
+}
+
+.book-list .meta {
+  font-size: 0.9rem;
+  color: #4a5568;
+  margin-top: 0.25rem;
+}
+
+.book-cover-thumb {
+  height: 60px;
+  width: auto;
+  vertical-align: middle;
+  margin-right: 0.75rem;
+}
+
+.no-image {
+  color: #4a5568;
+  font-style: italic;
+  margin-right: 0.75rem;
+}
+
+.book-cover-large {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.price {
+  font-variant-numeric: tabular-nums;
+  color: #2f855a;
+}
+
+.empty {
+  color: #4a5568;
+  font-style: italic;
+}
+
+.book-detail .byline {
+  color: #4a5568;
+  margin: 0 0 1rem;
+}
+
+.book-detail .category {
+  display: inline-block;
+  font-size: 0.85rem;
+  background: #e2e8f0;
+  color: #2d3748;
+  padding: 0.2rem 0.5rem;
+  border-radius: 3px;
+}
+
+.book-detail .description {
+  margin: 1.25rem 0;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.site-footer {
+  margin-top: 2rem;
+  padding: 1rem 1.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #718096;
+}
